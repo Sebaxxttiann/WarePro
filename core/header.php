@@ -277,6 +277,10 @@ if ($user_cargo === 'super_admin') {
                         <i class="fas fa-chalkboard-teacher"></i>
                         <span>Entrenamientos</span>
                     </a>
+                    <a href="<?php echo BASE_URL; ?>/modules/bodega/modulos.php" class="menu-item">
+                        <i class="fas fa-th-large"></i>
+                        <span>Módulos de bodega</span>
+                    </a>
 
                     <?php if ($es_gestor): ?>
                         <div class="menu-item-container">
